@@ -53,7 +53,7 @@ Use these demo credentials to explore the Government Admin Dashboard:
   Detail         Demo Credential
   -------------- -----------------
   **Admin ID**   `Govadmin1`
-  **Password**   `admin123`
+  **Password**   `123456`
 
 **[Open Admin
 Dashboard](https://jalrakshak-9i1p.onrender.com/admin.html)**
